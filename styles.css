@@ -1,0 +1,92 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: calibri, sans-serif;
+  background-color: #ffffff;
+  color: #333;
+}
+
+/* MAIN CONTAINER */
+#main_container {
+  max-width: 1000px;
+  margin: 30px auto;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* ========== SECTION 1 LAYOUT ========== */
+
+#section1 {
+  /* display controls how children (the boxes) are laid out */
+  display: flex;
+  flex-wrap: wrap;        /* allow boxes to wrap on small screens */
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+/* Generic box styling */
+.box {
+  background-color: #fafafa;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+/* Box 1 */
+.box1 {
+  flex: 1 1 250px;         /* grow, shrink, base width */
+  text-align: center;
+}
+
+
+.box1 h1 {
+  font-size: 1.7rem;
+  margin-bottom: 5px;
+}
+
+.box1 h2 {
+  font-size: 1rem;
+  color: #686666;
+}
+
+/* Box 2:*/
+.box2 {
+  flex: 1 1 250px;
+}
+
+.box2 h3 {
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+  letter-spacing: 0.05em;
+}
+
+.box2 ul {
+  list-style: none;
+}
+
+.box2 li {
+  margin-bottom: 5px;
+}
+
+/* Box 3 */
+.box3 {
+  flex: 1 1 100%;
+}
+
+.box3 h3 {
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+  letter-spacing: 0.05em;
+}
+
+.box3 p {
+  line-height: 1.5;
+}
